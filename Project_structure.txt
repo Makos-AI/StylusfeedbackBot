@@ -1,0 +1,29 @@
+stylus_support_bot/
+│
+├── bot.py
+├── config.py
+├── requirements.txt
+│
+├── handlers/
+│   ├── start.py
+│   ├── registration.py
+│   ├── complaints.py
+│   ├── assistant.py
+│   ├── tracking.py
+│   └── admin.py
+│
+├── keyboards/
+│   └── menus.py
+│
+├── services/
+│   ├── storage.py
+│   ├── complaint_id.py
+│   ├── ai_service.py
+│   └── analytics.py
+│
+├── data/
+│   ├── users.csv
+│   └── complaints.csv
+│
+└── uploads/
+
